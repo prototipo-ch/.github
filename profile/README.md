@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="https://prototipo.ch"><img src="https://raw.githubusercontent.com/prototipo-ch/.github/main/profile/banner.png" alt="prototipo.ch: your 3D file, printed in Zürich" width="100%"></a>
+  <a href="https://prototipo.ch"><img src="https://raw.githubusercontent.com/prototipo-ch/.github/main/profile/banner.png" alt="prototipo.ch: You bring the idea. We print it." width="100%"></a>
 </p>
 
-**Drop a 3D file, see the exact price in seconds, get it by post.** Printed in Zürich in PLA or PETG, sent anywhere in Switzerland.
+**You bring the idea. We print it.** 3D printing in Zürich, from a first print to a working prototype. Printed in PLA or PETG, sent anywhere in Switzerland.
 
 1. **Upload** an STL, 3MF, STEP, OBJ or PLY file and choose material, surface and strength.
 2. **Pay** by TWINT or card.
